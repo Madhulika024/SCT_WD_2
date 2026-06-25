@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Race Timer Pro</title>
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">
+
+            🏎️ Race Timer Pro
+
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="#features">Features</a>
+            </li>
+
+            <li>
+                <a href="#timer">Timer</a>
+            </li>
+
+            <li>
+                <a href="#analytics">Analytics</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+
+            <h1>
+
+                Track Every Millisecond
+                Like A Professional
+
+            </h1>
+
+            <p>
+
+                A premium stopwatch web application with
+                real-time lap tracking, performance analytics,
+                keyboard shortcuts and millisecond precision.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#timer"
+                    class="hero-btn">
+
+                    🚦 Start Racing
+
+                </a>
+
+                <a href="#features"
+                    class="hero-btn secondary">
+
+                    Learn More
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section
+        id="features"
+        class="features">
+
+        <h2>
+
+            Why Choose Race Timer Pro?
+
+        </h2>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+
+                <h3>
+
+                    ⚡ Precision Timing
+
+                </h3>
+
+                <p>
+
+                    Millisecond-level timing
+                    for accurate race tracking.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <h3>
+
+                    🏁 Lap Tracking
+
+                </h3>
+
+                <p>
+
+                    Save and review every lap
+                    during your session.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <h3>
+
+                    📊 Analytics Dashboard
+
+                </h3>
+
+                <p>
+
+                    Fastest, slowest and average
+                    lap performance analysis.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <h3>
+
+                    ⌨️ Keyboard Controls
+
+                </h3>
+
+                <p>
+
+                    Space, L and R shortcuts
+                    for faster operation.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TIMER SECTION -->
+
+    <section
+        id="timer"
+        class="timer-section">
+
+        <h2>
+
+            Live Race Session
+
+        </h2>
+
+        <div class="timer-card">
+
+            <div class="timer-label">
+
+                PROFESSIONAL STOPWATCH
+
+            </div>
+
+            <div
+                class="status"
+                id="status">
+
+                🔵 READY
+
+            </div>
+
+            <div id="mainTime">
+
+                00:00:00
+
+            </div>
+
+            <div id="milliTime">
+
+                000
+
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="startBtn">
+
+                ▶ Start
+
+            </button>
+
+            <button id="lapBtn">
+
+                🏁 Lap
+
+            </button>
+
+            <button id="resetBtn">
+
+                🔄 Reset
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ANALYTICS -->
+
+    <section
+        id="analytics"
+        class="analytics">
+
+        <h2>
+
+            📊 Performance Dashboard
+
+        </h2>
+
+        <p class="analytics-subtitle">
+
+            Track every lap and analyze
+            your performance in real time.
+
+        </p>
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+
+                <h3>
+
+                    ⭐ Fastest Lap
+
+                </h3>
+
+                <p id="fastestLap">
+
+                    --
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>
+
+                    🐢 Slowest Lap
+
+                </h3>
+
+                <p id="slowestLap">
+
+                    --
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>
+
+                    📈 Average Lap
+
+                </h3>
+
+                <p id="averageLap">
+
+                    --
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>
+
+                    🏁 Total Laps
+
+                </h3>
+
+                <p id="totalLaps">
+
+                    0
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LAP HISTORY -->
+
+    <section
+        class="lap-history">
+
+        <h2>
+
+            🏎️ Lap History
+
+        </h2>
+
+        <p class="analytics-subtitle">
+
+            Review all recorded laps
+            from your race session.
+
+        </p>
+
+        <ul id="lapList">
+
+        </ul>
+
+    </section>
+
+    <!-- CTA SECTION -->
+
+    <section
+        class="cta-section">
+
+        <h2>
+
+            Ready To Beat Your Best Time?
+
+        </h2>
+
+        <p>
+
+            Start your stopwatch session and
+            track every millisecond with precision.
+
+        </p>
+
+        <a href="#timer"
+            class="hero-btn">
+
+            🚀 Launch Timer
+
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>
+
+            🏎️ Race Timer Pro
+
+        </h2>
+
+        <p>
+
+            Developed as part of
+            SkillCraft Technology Internship
+
+        </p>
+
+        <p>
+
+            HTML • CSS • JavaScript
+
+        </p>
+
+        <p>
+
+            Keyboard Controls:
+            Space = Start/Pause |
+            L = Lap |
+            R = Reset
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
